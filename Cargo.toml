@@ -11,7 +11,7 @@ repository = "https://github.com/jbr/tide-tera"
 
 [dependencies]
 tide = { version = "0.16.0", default-features = false }
-tera = "1.6.1"
+tera = "2.0.0"
 
 [dev-dependencies]
 tide = { version = "0.16.0", default-features = true }
